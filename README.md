@@ -153,7 +153,6 @@ todo valor é um número inteiro de centavos, nunca um float.
 4. Comprar o mesmo carrinho de novo no app no ar, depois revisar e fazer o merge do pull request.
 
 ## O que eu aprendi
-  ## O que eu aprendi
 
   - **Dirigir agentes de IA:** o agente faz bem o que é pedido de forma clara e com limites explícitos. Por isso, todo pedido meu
   dizia qual agente usar, o que fazer, o que **não** fazer ("não corrija nada", "não faça o merge", "nunca mostre o token") e
